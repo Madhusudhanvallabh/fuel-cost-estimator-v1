@@ -1,0 +1,6 @@
+{
+  "appId": "com.vsd.journeycost",
+  "appName": "Journey Cost Calculator",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
